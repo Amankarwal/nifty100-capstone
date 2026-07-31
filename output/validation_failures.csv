@@ -1,0 +1,26 @@
+rule,table,company_id,field,issue,severity
+DQ-05,profitandloss,ADANIENSOL,opm_percentage,OPM mismatch: 4.39%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 1322.42%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 2275.53%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 3065.64%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 3433.39%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 5768.45%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 10340.12%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 5496.39%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 9914.98%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 2560.12%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 3125.53%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 13822.84%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 11917.31%,WARNING
+DQ-05,profitandloss,AXISBANK,opm_percentage,OPM mismatch: 9024.06%,WARNING
+DQ-05,profitandloss,BAJFINANCE,opm_percentage,OPM mismatch: 1334.51%,WARNING
+DQ-05,profitandloss,BAJFINANCE,opm_percentage,OPM mismatch: 1953.75%,WARNING
+DQ-05,profitandloss,BAJFINANCE,opm_percentage,OPM mismatch: 2834.40%,WARNING
+DQ-05,profitandloss,BAJFINANCE,opm_percentage,OPM mismatch: 3902.72%,WARNING
+DQ-05,profitandloss,BAJFINANCE,opm_percentage,OPM mismatch: 6280.50%,WARNING
+DQ-05,profitandloss,BAJFINANCE,opm_percentage,OPM mismatch: 7573.27%,WARNING
+DQ-06,profitandloss,ADANIENSOL,sales,Sales <= 0: 0,WARNING
+DQ-09,cashflow,TVSMOTOR,net_cash_flow,Net cash mismatch: 660.0 Cr,WARNING
+DQ-16,profitandloss,JIOFIN,year,Only 3 years of data,WARNING
+DQ-16,balancesheet,JIOFIN,year,Only 3 years of data,WARNING
+DQ-16,cashflow,JIOFIN,year,Only 2 years of data,WARNING

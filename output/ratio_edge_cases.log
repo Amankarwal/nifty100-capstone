@@ -1,0 +1,58 @@
+Nifty 100 — Ratio Edge Cases Log
+============================================================
+Generated: Sprint 2 | Aman Karwal | July 2026
+Total entries: 52
+============================================================
+
+ROCE ANOMALY | ABB | Source: 46.0% | Computed: 36.5% | Diff: 9.5% | Category: Formula discrepancy
+ROCE ANOMALY | ADANIGREEN | Source: 96.5% | Computed: 7.2% | Diff: 89.3% | Category: Formula discrepancy
+ROCE ANOMALY | ADANIPOWER | Source: 32.2% | Computed: 18.4% | Diff: 13.8% | Category: Formula discrepancy
+ROCE ANOMALY | ASIANPAINT | Source: 41.8% | Computed: 31.8% | Diff: 10.0% | Category: Formula discrepancy
+ROCE ANOMALY | BAJAJ-AUTO | Source: 33.5% | Computed: 27.2% | Diff: 6.3% | Category: Formula discrepancy
+ROCE ANOMALY | BAJAJFINSV | Source: 21.1% | Computed: 11.4% | Diff: 9.7% | Category: Bank carve-out
+ROCE ANOMALY | BAJAJHLDNG | Source: 13.1% | Computed: 2.8% | Diff: 10.3% | Category: Bank carve-out
+ROCE ANOMALY | BAJFINANCE | Source: 11.9% | Computed: 4.2% | Diff: 7.7% | Category: Bank carve-out
+ROCE ANOMALY | BEL | Source: 34.6% | Computed: 3628.3% | Diff: 3593.7% | Category: Formula discrepancy
+ROCE ANOMALY | BOSCHLTD | Source: 20.6% | Computed: 13.8% | Diff: 6.8% | Category: Formula discrepancy
+ROCE ANOMALY | CHOLAFIN | Source: 10.4% | Computed: 3.4% | Diff: 7.0% | Category: Bank carve-out
+ROCE ANOMALY | CIPLA | Source: 22.8% | Computed: 67.6% | Diff: 44.8% | Category: Formula discrepancy
+ROCE ANOMALY | COALINDIA | Source: 63.6% | Computed: 98.2% | Diff: 34.6% | Category: Formula discrepancy
+ROCE ANOMALY | DRREDDY | Source: 26.5% | Computed: 21.4% | Diff: 5.1% | Category: Formula discrepancy
+ROCE ANOMALY | EICHERMOT | Source: 31.1% | Computed: 20.2% | Diff: 10.9% | Category: Formula discrepancy
+ROCE ANOMALY | GODREJCP | Source: 26.5% | Computed: 17.2% | Diff: 9.3% | Category: Formula discrepancy
+ROCE ANOMALY | HAL | Source: 38.9% | Computed: 2591.0% | Diff: 2552.1% | Category: Formula discrepancy
+ROCE ANOMALY | HDFCLIFE | Source: 6.6% | Computed: 646.0% | Diff: 639.3% | Category: Bank carve-out
+ROCE ANOMALY | HEROMOTOCO | Source: 29.1% | Computed: 173.7% | Diff: 144.6% | Category: Formula discrepancy
+ROCE ANOMALY | HINDALCO | Source: 11.3% | Computed: 113.6% | Diff: 102.3% | Category: Formula discrepancy
+ROCE ANOMALY | HINDUNILVR | Source: 27.2% | Computed: 87.3% | Diff: 60.1% | Category: Formula discrepancy
+ROCE ANOMALY | ICICIGI | Source: 22.5% | Computed: 145.2% | Diff: 122.7% | Category: Bank carve-out
+ROCE ANOMALY | ICICIPRULI | Source: 8.8% | Computed: 754.0% | Diff: 745.2% | Category: Bank carve-out
+ROCE ANOMALY | INDIGO | Source: 24.5% | Computed: 4953.5% | Diff: 4929.0% | Category: Formula discrepancy
+ROCE ANOMALY | INFY | Source: 40.0% | Computed: 32.9% | Diff: 7.1% | Category: Formula discrepancy
+ROCE ANOMALY | IRCTC | Source: 53.8% | Computed: 42.8% | Diff: 11.0% | Category: Formula discrepancy
+ROCE ANOMALY | LICI | Source: 63.8% | Computed: 39.1% | Diff: 24.7% | Category: Bank carve-out
+ROCE ANOMALY | LT | Source: 17.2% | Computed: 118.5% | Diff: 101.4% | Category: Formula discrepancy
+ROCE ANOMALY | LTIM | Source: 34.1% | Computed: 25.2% | Diff: 8.9% | Category: Formula discrepancy
+ROCE ANOMALY | M&M | Source: 27.0% | Computed: 11.5% | Diff: 15.4% | Category: Formula discrepancy
+ROCE ANOMALY | MARUTI | Source: 23.7% | Computed: 15.6% | Diff: 8.1% | Category: Formula discrepancy
+ROCE ANOMALY | NESTLEIND | Source: 185.4% | Computed: 143.1% | Diff: 42.3% | Category: Formula discrepancy
+ROCE ANOMALY | PFC | Source: 10.0% | Computed: 3.5% | Diff: 6.5% | Category: Bank carve-out
+ROCE ANOMALY | SBILIFE | Source: 13.2% | Computed: 1.1% | Diff: 12.1% | Category: Bank carve-out
+ROCE ANOMALY | SHRIRAMFIN | Source: 11.3% | Computed: 4.1% | Diff: 7.2% | Category: Bank carve-out
+ROCE ANOMALY | SIEMENS | Source: 25.6% | Computed: 17.7% | Diff: 7.9% | Category: Formula discrepancy
+ROE ANOMALY | ADANIENT | Source: 13.64% | Computed: 8.53% | Diff: 5.11% | Category: Version difference
+ROE ANOMALY | ADANIPOWER | Source: 57.10% | Computed: 48.28% | Diff: 8.82% | Category: Version difference
+ROE ANOMALY | BAJAJFINSV | Source: 11.72% | Computed: 25.85% | Diff: 14.13% | Category: Version difference
+ROE ANOMALY | BPCL | Source: 41.90% | Computed: 35.51% | Diff: 6.39% | Category: Version difference
+ROE ANOMALY | COALINDIA | Source: 52.00% | Computed: 45.17% | Diff: 6.83% | Category: Version difference
+ROE ANOMALY | GODREJCP | Source: 6.77% | Computed: -4.45% | Diff: 11.22% | Category: Version difference
+ROE ANOMALY | IRCTC | Source: 40.40% | Computed: 34.40% | Diff: 6.00% | Category: Version difference
+ROE ANOMALY | LICI | Source: 63.61% | Computed: 49.45% | Diff: 14.16% | Category: Version difference
+ROE ANOMALY | LT | Source: 10.49% | Computed: 77.67% | Diff: 67.18% | Category: Version difference
+ROE ANOMALY | NESTLEIND | Source: 135.61% | Computed: 117.75% | Diff: 17.86% | Category: Version difference
+ROE ANOMALY | PFC | Source: 19.49% | Computed: 26.16% | Diff: 6.67% | Category: Version difference
+ROE ANOMALY | PNB | Source: 8.70% | Computed: 61.32% | Diff: 52.62% | Category: Version difference
+ROE ANOMALY | TATAMOTORS | Source: 49.40% | Computed: 37.46% | Diff: 11.94% | Category: Version difference
+ROE ANOMALY | TATASTEEL | Source: 6.55% | Computed: -5.33% | Diff: 11.88% | Category: Version difference
+ROE ANOMALY | TCS | Source: 0.52% | Computed: 50.94% | Diff: 50.42% | Category: Anomalous source value
+ROE ANOMALY | TRENT | Source: 27.20% | Computed: 36.31% | Diff: 9.11% | Category: Version difference
