@@ -1,0 +1,12 @@
+company_id,metric,value,z_score,sector,sector_mean,sector_std
+PNB,roe,61.3206,3.2495,Financials,19.0071,13.0214
+INDIGO,roce,4953.5408,3.4726,Consumer Discretionary,382.8318,1316.2073
+ICICIPRULI,roce,753.9779,3.222,Financials,79.032,209.4804
+BAJAJHLDNG,npm,432.7262,4.3899,Financials,39.2564,89.6313
+ADANIGREEN,de_ratio,6.5953,3.0229,Energy,1.5385,1.6729
+TATAMOTORS,fcf_cr,45133.0,3.2289,Consumer Discretionary,4444.1429,12601.4045
+INDIGO,asset_turnover,56.3863,3.4726,Consumer Discretionary,5.1578,14.7522
+PNB,asset_turnover,1.507,4.2336,Financials,0.1983,0.3091
+BAJAJHLDNG,icr,3764.5,3.497,Financials,366.0323,971.832
+INDIGO,roa,668.3306,3.4727,Consumer Discretionary,59.2259,175.3996
+PNB,roa,12.6529,3.1558,Financials,2.7259,3.1456

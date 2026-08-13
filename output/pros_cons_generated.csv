@@ -1,0 +1,427 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+ABB,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ABB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+ABB,pro,PRO_09,Earnings per share growing at 16.7% CAGR indicates strong earnings quality,73
+ADANIENSOL,pro,PRO_05,Operating profit margin of 34.4% indicates strong pricing power and cost discipline,82
+ADANIENSOL,con,CON_01,Debt-to-equity ratio of 2.9x is elevated for a non-financial company and warrants monitoring,79
+ADANIENSOL,con,CON_10,Return on capital employed of 7.9% suggests insufficient returns on invested capital,75
+ADANIENT,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+ADANIENT,pro,PRO_04,Revenue growing at 18.7% CAGR over 5 years reflects strong business momentum,83
+ADANIENT,pro,PRO_06,Net profit compounding at 42.4% over 5 years creates significant shareholder value,86
+ADANIENT,pro,PRO_09,Earnings per share growing at 37.4% CAGR indicates strong earnings quality,83
+ADANIENT,con,CON_10,Return on capital employed of 8.0% suggests insufficient returns on invested capital,75
+ADANIGREEN,pro,PRO_04,Revenue growing at 33.4% CAGR over 5 years reflects strong business momentum,98
+ADANIGREEN,pro,PRO_05,Operating profit margin of 79.4% indicates strong pricing power and cost discipline,100
+ADANIGREEN,con,CON_01,Debt-to-equity ratio of 6.6x is elevated for a non-financial company and warrants monitoring,97
+ADANIGREEN,con,CON_10,Return on capital employed of 7.2% suggests insufficient returns on invested capital,75
+ADANIPORTS,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80
+ADANIPORTS,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+ADANIPORTS,pro,PRO_04,Revenue growing at 19.1% CAGR over 5 years reflects strong business momentum,84
+ADANIPORTS,pro,PRO_05,Operating profit margin of 58.4% indicates strong pricing power and cost discipline,94
+ADANIPORTS,pro,PRO_06,Net profit compounding at 20.8% over 5 years creates significant shareholder value,75
+ADANIPORTS,pro,PRO_09,Earnings per share growing at 18.8% CAGR indicates strong earnings quality,74
+ADANIPOWER,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+ADANIPOWER,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+ADANIPOWER,pro,PRO_04,Revenue growing at 15.6% CAGR over 5 years reflects strong business momentum,80
+ADANIPOWER,pro,PRO_05,Operating profit margin of 36.2% indicates strong pricing power and cost discipline,83
+AMBUJACEM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+AMBUJACEM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+AMBUJACEM,con,CON_12,Revenue growing at only 4.8% over 5 years lags inflation and suggests limited momentum,75
+APOLLOHOSP,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,81
+APOLLOHOSP,pro,PRO_06,Net profit compounding at 23.2% over 5 years creates significant shareholder value,76
+APOLLOHOSP,pro,PRO_09,Earnings per share growing at 20.0% CAGR indicates strong earnings quality,74
+ASIANPAINT,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+ASIANPAINT,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+ASIANPAINT,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+AXISBANK,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+AXISBANK,pro,PRO_05,Operating profit margin of 34.7% indicates strong pricing power and cost discipline,82
+AXISBANK,pro,PRO_06,Net profit compounding at 74.6% over 5 years creates significant shareholder value,100
+AXISBANK,pro,PRO_09,Earnings per share growing at 69.9% CAGR indicates strong earnings quality,99
+AXISBANK,con,CON_10,Return on capital employed of 2.5% suggests insufficient returns on invested capital,75
+BAJAJ-AUTO,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+BAJAJ-AUTO,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+BAJAJ-AUTO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+BAJAJFINSV,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+BAJAJFINSV,pro,PRO_04,Revenue growing at 18.4% CAGR over 5 years reflects strong business momentum,83
+BAJAJFINSV,pro,PRO_05,Operating profit margin of 37.0% indicates strong pricing power and cost discipline,83
+BAJAJFINSV,pro,PRO_06,Net profit compounding at 22.5% over 5 years creates significant shareholder value,76
+BAJAJFINSV,pro,PRO_09,Earnings per share growing at 20.3% CAGR indicates strong earnings quality,75
+BAJAJFINSV,con,CON_02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,80
+BAJAJHLDNG,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+BAJAJHLDNG,pro,PRO_04,Revenue growing at 31.8% CAGR over 5 years reflects strong business momentum,96
+BAJAJHLDNG,pro,PRO_05,Operating profit margin of 91.8% indicates strong pricing power and cost discipline,100
+BAJAJHLDNG,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+BAJAJHLDNG,pro,PRO_09,Earnings per share growing at 19.9% CAGR indicates strong earnings quality,74
+BAJAJHLDNG,con,CON_10,Return on capital employed of 2.8% suggests insufficient returns on invested capital,75
+BAJFINANCE,pro,PRO_04,Revenue growing at 18.7% CAGR over 5 years reflects strong business momentum,83
+BAJFINANCE,pro,PRO_05,Operating profit margin of 29.3% indicates strong pricing power and cost discipline,79
+BAJFINANCE,pro,PRO_06,Net profit compounding at 23.9% over 5 years creates significant shareholder value,76
+BAJFINANCE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+BAJFINANCE,pro,PRO_09,Earnings per share growing at 23.3% CAGR indicates strong earnings quality,76
+BAJFINANCE,con,CON_02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,80
+BAJFINANCE,con,CON_10,Return on capital employed of 4.2% suggests insufficient returns on invested capital,75
+BANKBARODA,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+BANKBARODA,pro,PRO_05,Operating profit margin of 37.5% indicates strong pricing power and cost discipline,83
+BANKBARODA,pro,PRO_06,Net profit compounding at 83.0% over 5 years creates significant shareholder value,100
+BANKBARODA,pro,PRO_09,Earnings per share growing at 81.1% CAGR indicates strong earnings quality,100
+BANKBARODA,con,CON_10,Return on capital employed of 2.7% suggests insufficient returns on invested capital,75
+BEL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+BEL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+BHARTIARTL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+BHARTIARTL,pro,PRO_05,Operating profit margin of 52.2% indicates strong pricing power and cost discipline,91
+BHARTIARTL,con,CON_01,Debt-to-equity ratio of 2.6x is elevated for a non-financial company and warrants monitoring,78
+BHEL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+BHEL,con,CON_12,Revenue growing at only 3.8% over 5 years lags inflation and suggests limited momentum,75
+BHEL,con,CON_10,Return on capital employed of 1.4% suggests insufficient returns on invested capital,75
+BOSCHLTD,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+BOSCHLTD,pro,PRO_06,Net profit compounding at 26.2% over 5 years creates significant shareholder value,78
+BOSCHLTD,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+BOSCHLTD,pro,PRO_09,Earnings per share growing at 26.3% CAGR indicates strong earnings quality,78
+BPCL,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+BPCL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+BPCL,pro,PRO_06,Net profit compounding at 30.2% over 5 years creates significant shareholder value,80
+BPCL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+BPCL,pro,PRO_09,Earnings per share growing at 35.5% CAGR indicates strong earnings quality,82
+BRITANNIA,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+BRITANNIA,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+BRITANNIA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+CANBK,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,81
+CANBK,pro,PRO_04,Revenue growing at 19.1% CAGR over 5 years reflects strong business momentum,84
+CANBK,pro,PRO_05,Operating profit margin of 41.8% indicates strong pricing power and cost discipline,85
+CANBK,con,CON_10,Return on capital employed of 3.1% suggests insufficient returns on invested capital,75
+CHOLAFIN,pro,PRO_04,Revenue growing at 20.9% CAGR over 5 years reflects strong business momentum,85
+CHOLAFIN,pro,PRO_05,Operating profit margin of 28.1% indicates strong pricing power and cost discipline,79
+CHOLAFIN,pro,PRO_06,Net profit compounding at 29.6% over 5 years creates significant shareholder value,79
+CHOLAFIN,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+CHOLAFIN,pro,PRO_09,Earnings per share growing at 28.8% CAGR indicates strong earnings quality,79
+CHOLAFIN,con,CON_02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,80
+CHOLAFIN,con,CON_10,Return on capital employed of 3.4% suggests insufficient returns on invested capital,75
+CIPLA,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+CIPLA,pro,PRO_05,Operating profit margin of 75.6% indicates strong pricing power and cost discipline,100
+CIPLA,pro,PRO_06,Net profit compounding at 27.2% over 5 years creates significant shareholder value,78
+CIPLA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+CIPLA,pro,PRO_09,Earnings per share growing at 26.7% CAGR indicates strong earnings quality,78
+COALINDIA,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+COALINDIA,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+COALINDIA,pro,PRO_05,Operating profit margin of 66.3% indicates strong pricing power and cost discipline,98
+COALINDIA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+COALINDIA,pro,PRO_09,Earnings per share growing at 15.7% CAGR indicates strong earnings quality,72
+DABUR,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+DABUR,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+DABUR,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+DIVISLAB,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,90
+DIVISLAB,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+DIVISLAB,pro,PRO_05,Operating profit margin of 28.2% indicates strong pricing power and cost discipline,79
+DIVISLAB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+DLF,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+DLF,pro,PRO_05,Operating profit margin of 33.0% indicates strong pricing power and cost discipline,81
+DLF,con,CON_12,Revenue growing at only 2.9% over 5 years lags inflation and suggests limited momentum,75
+DLF,con,CON_10,Return on capital employed of 4.5% suggests insufficient returns on invested capital,75
+DMART,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+DMART,pro,PRO_04,Revenue growing at 18.1% CAGR over 5 years reflects strong business momentum,83
+DMART,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+DMART,pro,PRO_09,Earnings per share growing at 16.0% CAGR indicates strong earnings quality,72
+DRREDDY,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+DRREDDY,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+DRREDDY,pro,PRO_05,Operating profit margin of 28.3% indicates strong pricing power and cost discipline,79
+DRREDDY,pro,PRO_06,Net profit compounding at 21.9% over 5 years creates significant shareholder value,75
+DRREDDY,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+DRREDDY,pro,PRO_09,Earnings per share growing at 21.7% CAGR indicates strong earnings quality,75
+EICHERMOT,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+EICHERMOT,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,81
+EICHERMOT,pro,PRO_05,Operating profit margin of 26.2% indicates strong pricing power and cost discipline,78
+EICHERMOT,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+EICHERMOT,pro,PRO_09,Earnings per share growing at 18.4% CAGR indicates strong earnings quality,74
+GAIL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+GAIL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+GODREJCP,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,90
+GODREJCP,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,81
+GODREJCP,con,CON_04,Company reported a net loss in the most recent financial year,95
+GRASIM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+GRASIM,con,CON_10,Return on capital employed of 9.8% suggests insufficient returns on invested capital,75
+HAL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+HAL,pro,PRO_05,Operating profit margin of 32.1% indicates strong pricing power and cost discipline,81
+HAL,pro,PRO_06,Net profit compounding at 24.4% over 5 years creates significant shareholder value,77
+HAL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+HAL,pro,PRO_09,Earnings per share growing at 24.8% CAGR indicates strong earnings quality,77
+HAVELLS,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,85
+HAVELLS,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+HAVELLS,pro,PRO_04,Revenue growing at 17.0% CAGR over 5 years reflects strong business momentum,81
+HAVELLS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+HCLTECH,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+HCLTECH,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+HCLTECH,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+HDFCBANK,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+HDFCBANK,pro,PRO_04,Revenue growing at 21.9% CAGR over 5 years reflects strong business momentum,86
+HDFCBANK,pro,PRO_05,Operating profit margin of 61.4% indicates strong pricing power and cost discipline,95
+HDFCBANK,pro,PRO_06,Net profit compounding at 21.5% over 5 years creates significant shareholder value,75
+HDFCBANK,con,CON_10,Return on capital employed of 4.8% suggests insufficient returns on invested capital,75
+HDFCBANK,con,CON_06,Interest coverage ratio of 1.4x indicates risk of not meeting debt obligations,85
+HDFCLIFE,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+HDFCLIFE,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+HDFCLIFE,pro,PRO_04,Revenue growing at 28.0% CAGR over 5 years reflects strong business momentum,92
+HDFCLIFE,pro,PRO_05,Operating profit margin of 99.5% indicates strong pricing power and cost discipline,100
+HDFCLIFE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+HEROMOTOCO,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+HEROMOTOCO,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+HEROMOTOCO,pro,PRO_05,Operating profit margin of 86.1% indicates strong pricing power and cost discipline,100
+HEROMOTOCO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+HINDALCO,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+HINDALCO,pro,PRO_05,Operating profit margin of 88.9% indicates strong pricing power and cost discipline,100
+HINDALCO,pro,PRO_06,Net profit compounding at 27.1% over 5 years creates significant shareholder value,78
+HINDALCO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+HINDALCO,pro,PRO_09,Earnings per share growing at 26.9% CAGR indicates strong earnings quality,78
+HINDUNILVR,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+HINDUNILVR,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+HINDUNILVR,pro,PRO_05,Operating profit margin of 76.3% indicates strong pricing power and cost discipline,100
+HINDUNILVR,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+ICICIBANK,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+ICICIBANK,pro,PRO_04,Revenue growing at 16.3% CAGR over 5 years reflects strong business momentum,81
+ICICIBANK,pro,PRO_05,Operating profit margin of 62.4% indicates strong pricing power and cost discipline,96
+ICICIBANK,pro,PRO_06,Net profit compounding at 36.1% over 5 years creates significant shareholder value,83
+ICICIBANK,pro,PRO_09,Earnings per share growing at 36.1% CAGR indicates strong earnings quality,83
+ICICIBANK,con,CON_10,Return on capital employed of 5.1% suggests insufficient returns on invested capital,75
+ICICIBANK,con,CON_06,Interest coverage ratio of 1.3x indicates risk of not meeting debt obligations,85
+ICICIGI,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+ICICIGI,pro,PRO_04,Revenue growing at 15.1% CAGR over 5 years reflects strong business momentum,80
+ICICIGI,pro,PRO_05,Operating profit margin of 87.4% indicates strong pricing power and cost discipline,100
+ICICIGI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+ICICIPRULI,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,90
+ICICIPRULI,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,81
+ICICIPRULI,pro,PRO_04,Revenue growing at 29.8% CAGR over 5 years reflects strong business momentum,94
+ICICIPRULI,pro,PRO_05,Operating profit margin of 102.0% indicates strong pricing power and cost discipline,100
+ICICIPRULI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+INDIGO,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+INDIGO,pro,PRO_04,Revenue growing at 16.4% CAGR over 5 years reflects strong business momentum,81
+INDIGO,pro,PRO_05,Operating profit margin of 76.3% indicates strong pricing power and cost discipline,100
+INDIGO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+INDUSINDBK,pro,PRO_05,Operating profit margin of 38.6% indicates strong pricing power and cost discipline,84
+INDUSINDBK,con,CON_10,Return on capital employed of 3.5% suggests insufficient returns on invested capital,75
+INFY,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+INFY,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+INFY,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+IOC,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+IOC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+IRCTC,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+IRCTC,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+IRCTC,pro,PRO_05,Operating profit margin of 34.3% indicates strong pricing power and cost discipline,82
+IRCTC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+IRCTC,pro,PRO_09,Earnings per share growing at 20.1% CAGR indicates strong earnings quality,75
+IRFC,pro,PRO_05,Operating profit margin of 99.5% indicates strong pricing power and cost discipline,100
+IRFC,con,CON_10,Return on capital employed of 5.7% suggests insufficient returns on invested capital,75
+IRFC,con,CON_06,Interest coverage ratio of 1.3x indicates risk of not meeting debt obligations,85
+ITC,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+ITC,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+ITC,pro,PRO_05,Operating profit margin of 37.0% indicates strong pricing power and cost discipline,83
+ITC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+JINDALSTEL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,81
+JIOFIN,pro,PRO_03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+JIOFIN,pro,PRO_05,Operating profit margin of 84.0% indicates strong pricing power and cost discipline,100
+JIOFIN,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+JIOFIN,con,CON_10,Return on capital employed of 1.1% suggests insufficient returns on invested capital,75
+JSWENERGY,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+JSWENERGY,pro,PRO_05,Operating profit margin of 46.9% indicates strong pricing power and cost discipline,88
+JSWENERGY,con,CON_10,Return on capital employed of 7.2% suggests insufficient returns on invested capital,75
+JSWSTEEL,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+JSWSTEEL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+JSWSTEEL,pro,PRO_04,Revenue growing at 18.4% CAGR over 5 years reflects strong business momentum,83
+KOTAKBANK,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,75
+KOTAKBANK,pro,PRO_05,Operating profit margin of 83.7% indicates strong pricing power and cost discipline,100
+KOTAKBANK,pro,PRO_06,Net profit compounding at 21.3% over 5 years creates significant shareholder value,75
+KOTAKBANK,pro,PRO_09,Earnings per share growing at 20.2% CAGR indicates strong earnings quality,75
+KOTAKBANK,con,CON_10,Return on capital employed of 7.1% suggests insufficient returns on invested capital,75
+KOTAKBANK,con,CON_06,Interest coverage ratio of 1.2x indicates risk of not meeting debt obligations,85
+LICI,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,90
+LICI,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+LICI,pro,PRO_03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+LICI,pro,PRO_06,Net profit compounding at 72.6% over 5 years creates significant shareholder value,100
+LICI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+LODHA,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+LODHA,pro,PRO_05,Operating profit margin of 25.8% indicates strong pricing power and cost discipline,77
+LODHA,pro,PRO_06,Net profit compounding at 27.6% over 5 years creates significant shareholder value,78
+LODHA,pro,PRO_09,Earnings per share growing at 22.7% CAGR indicates strong earnings quality,76
+LODHA,con,CON_12,Revenue growing at only 1.8% over 5 years lags inflation and suggests limited momentum,75
+LODHA,con,CON_10,Return on capital employed of 9.8% suggests insufficient returns on invested capital,75
+LT,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+LTIM,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+LTIM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+LTIM,pro,PRO_04,Revenue growing at 27.8% CAGR over 5 years reflects strong business momentum,92
+LTIM,pro,PRO_06,Net profit compounding at 24.6% over 5 years creates significant shareholder value,77
+LTIM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+M&M,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80
+M&M,pro,PRO_09,Earnings per share growing at 148.6% CAGR indicates strong earnings quality,100
+MARUTI,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+MARUTI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+MARUTI,pro,PRO_09,Earnings per share growing at 18.9% CAGR indicates strong earnings quality,74
+MOTHERSON,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,85
+MOTHERSON,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+MOTHERSON,pro,PRO_06,Net profit compounding at 26.1% over 5 years creates significant shareholder value,78
+MOTHERSON,pro,PRO_09,Earnings per share growing at 24.6% CAGR indicates strong earnings quality,77
+NAUKRI,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80
+NAUKRI,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+NAUKRI,pro,PRO_04,Revenue growing at 15.2% CAGR over 5 years reflects strong business momentum,80
+NAUKRI,pro,PRO_05,Operating profit margin of 28.0% indicates strong pricing power and cost discipline,79
+NAUKRI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+NAUKRI,con,CON_10,Return on capital employed of 2.0% suggests insufficient returns on invested capital,75
+NESTLEIND,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+NESTLEIND,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+NESTLEIND,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+NHPC,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+NHPC,pro,PRO_05,Operating profit margin of 49.9% indicates strong pricing power and cost discipline,89
+NHPC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+NHPC,con,CON_12,Revenue growing at only -0.6% over 5 years lags inflation and suggests limited momentum,75
+NHPC,con,CON_10,Return on capital employed of 5.1% suggests insufficient returns on invested capital,75
+NTPC,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+NTPC,pro,PRO_05,Operating profit margin of 28.8% indicates strong pricing power and cost discipline,79
+NTPC,con,CON_10,Return on capital employed of 8.9% suggests insufficient returns on invested capital,75
+ONGC,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+ONGC,pro,PRO_06,Net profit compounding at 29.9% over 5 years creates significant shareholder value,79
+ONGC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+ONGC,pro,PRO_09,Earnings per share growing at 29.7% CAGR indicates strong earnings quality,79
+PFC,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,90
+PFC,pro,PRO_05,Operating profit margin of 36.7% indicates strong pricing power and cost discipline,83
+PFC,pro,PRO_06,Net profit compounding at 24.4% over 5 years creates significant shareholder value,77
+PFC,pro,PRO_09,Earnings per share growing at 23.8% CAGR indicates strong earnings quality,76
+PFC,con,CON_10,Return on capital employed of 3.5% suggests insufficient returns on invested capital,75
+PFC,con,CON_06,Interest coverage ratio of 0.6x indicates risk of not meeting debt obligations,85
+PIDILITIND,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+PIDILITIND,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+PIDILITIND,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+PNB,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+PNB,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+PNB,pro,PRO_04,Revenue growing at 16.2% CAGR over 5 years reflects strong business momentum,81
+PNB,pro,PRO_06,Net profit compounding at 97.4% over 5 years creates significant shareholder value,100
+PNB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+PNB,pro,PRO_09,Earnings per share growing at 67.0% CAGR indicates strong earnings quality,98
+POWERGRID,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+POWERGRID,pro,PRO_05,Operating profit margin of 86.9% indicates strong pricing power and cost discipline,100
+POWERGRID,con,CON_12,Revenue growing at only 4.0% over 5 years lags inflation and suggests limited momentum,75
+RECLTD,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80
+RECLTD,pro,PRO_05,Operating profit margin of 100.8% indicates strong pricing power and cost discipline,100
+RECLTD,pro,PRO_06,Net profit compounding at 24.5% over 5 years creates significant shareholder value,77
+RECLTD,pro,PRO_09,Earnings per share growing at 24.6% CAGR indicates strong earnings quality,77
+RECLTD,con,CON_02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,80
+RECLTD,con,CON_10,Return on capital employed of 9.3% suggests insufficient returns on invested capital,75
+RELIANCE,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+RELIANCE,con,CON_10,Return on capital employed of 8.9% suggests insufficient returns on invested capital,75
+SBILIFE,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+SBILIFE,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+SBILIFE,pro,PRO_03,Debt-free balance sheet provides financial flexibility and eliminates interest burden,95
+SBILIFE,pro,PRO_04,Revenue growing at 24.3% CAGR over 5 years reflects strong business momentum,89
+SBILIFE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+SBILIFE,con,CON_10,Return on capital employed of 1.1% suggests insufficient returns on invested capital,75
+SHREECEM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+SHREECEM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+SHRIRAMFIN,pro,PRO_04,Revenue growing at 19.2% CAGR over 5 years reflects strong business momentum,84
+SHRIRAMFIN,pro,PRO_05,Operating profit margin of 28.9% indicates strong pricing power and cost discipline,79
+SHRIRAMFIN,pro,PRO_06,Net profit compounding at 30.4% over 5 years creates significant shareholder value,80
+SHRIRAMFIN,pro,PRO_09,Earnings per share growing at 20.1% CAGR indicates strong earnings quality,75
+SHRIRAMFIN,con,CON_02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,80
+SHRIRAMFIN,con,CON_10,Return on capital employed of 4.1% suggests insufficient returns on invested capital,75
+SHRIRAMFIN,con,CON_06,Interest coverage ratio of 0.7x indicates risk of not meeting debt obligations,85
+SIEMENS,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,75
+SIEMENS,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,85
+SIEMENS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+SIEMENS,pro,PRO_09,Earnings per share growing at 19.6% CAGR indicates strong earnings quality,74
+SUNPHARMA,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80
+SUNPHARMA,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,87
+SUNPHARMA,pro,PRO_05,Operating profit margin of 26.8% indicates strong pricing power and cost discipline,78
+SUNPHARMA,pro,PRO_06,Net profit compounding at 21.7% over 5 years creates significant shareholder value,75
+SUNPHARMA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+SUNPHARMA,pro,PRO_09,Earnings per share growing at 23.5% CAGR indicates strong earnings quality,76
+TATACONSUM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+TATACONSUM,pro,PRO_06,Net profit compounding at 20.5% over 5 years creates significant shareholder value,75
+TATACONSUM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+TATACONSUM,pro,PRO_09,Earnings per share growing at 19.1% CAGR indicates strong earnings quality,74
+TATACONSUM,con,CON_10,Return on capital employed of 9.8% suggests insufficient returns on invested capital,75
+TATAMOTORS,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,80
+TATAMOTORS,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,77
+TATAPOWER,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+TATAPOWER,pro,PRO_04,Revenue growing at 16.9% CAGR over 5 years reflects strong business momentum,81
+TATAPOWER,pro,PRO_06,Net profit compounding at 27.3% over 5 years creates significant shareholder value,78
+TATAPOWER,pro,PRO_09,Earnings per share growing at 24.6% CAGR indicates strong earnings quality,77
+TATAPOWER,con,CON_10,Return on capital employed of 8.1% suggests insufficient returns on invested capital,75
+TATASTEEL,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+TATASTEEL,con,CON_10,Return on capital employed of 6.9% suggests insufficient returns on invested capital,75
+TCS,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+TCS,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+TCS,pro,PRO_05,Operating profit margin of 26.7% indicates strong pricing power and cost discipline,78
+TCS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+TECHM,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95
+TECHM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,89
+TECHM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing,85
+TECHM,con,CON_10,Return on capital employed of 9.2% suggests insufficient returns on invested capital,75
+TITAN,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+TITAN,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+TITAN,pro,PRO_04,Revenue growing at 20.9% CAGR over 5 years reflects strong business momentum,85
+TITAN,pro,PRO_09,Earnings per share growing at 16.8% CAGR indicates strong earnings quality,73
+TORNTPHARM,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+TORNTPHARM,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,83
+TORNTPHARM,pro,PRO_05,Operating profit margin of 31.4% indicates strong pricing power and cost discipline,80
+TRENT,pro,PRO_02,Strong free cash flow generation over 5 years signals healthy business fundamentals,79
+TRENT,pro,PRO_04,Revenue growing at 33.9% CAGR over 5 years reflects strong business momentum,98
+TRENT,pro,PRO_06,Net profit compounding at 76.4% over 5 years creates significant shareholder value,100
+TRENT,pro,PRO_09,Earnings per share growing at 76.2% CAGR indicates strong earnings quality,100
+TVSMOTOR,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,100
+TVSMOTOR,pro,PRO_04,Revenue growing at 17.9% CAGR over 5 years reflects strong business momentum,82
+TVSMOTOR,pro,PRO_06,Net profit compounding at 26.5% over 5 years creates significant shareholder value,78
+TVSMOTOR,pro,PRO_09,Earnings per share growing at 26.4% CAGR indicates strong earnings quality,78
+TVSMOTOR,con,CON_01,Debt-to-equity ratio of 3.8x is elevated for a non-financial company and warrants monitoring,84
+TVSMOTOR,con,CON_02,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,80
+ATGL,pro,PRO_DEFAULT,Company is a Nifty 100 constituent reflecting large market capitalisation and investor confidence,61
+SBIN,pro,PRO_DEFAULT,Company is a Nifty 100 constituent reflecting large market capitalisation and investor confidence,61
+ABB,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ADANIPORTS,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ADANIPOWER,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+APOLLOHOSP,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ASIANPAINT,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ATGL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+BAJAJ-AUTO,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+BEL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+BOSCHLTD,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+BPCL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+BRITANNIA,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+CIPLA,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+COALINDIA,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+DABUR,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+DIVISLAB,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+DMART,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+DRREDDY,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+EICHERMOT,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+GAIL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HAL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HAVELLS,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HCLTECH,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HDFCLIFE,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HEROMOTOCO,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HINDALCO,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+HINDUNILVR,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ICICIGI,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ICICIPRULI,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+INDIGO,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+INFY,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+IOC,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+IRCTC,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ITC,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+JINDALSTEL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+JSWSTEEL,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+LICI,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+LT,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+LTIM,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+M&M,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+MARUTI,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+MOTHERSON,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+NESTLEIND,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+ONGC,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+PIDILITIND,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+PNB,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+SBIN,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+SHREECEM,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+SIEMENS,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+SUNPHARMA,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+TATAMOTORS,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+TCS,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+TITAN,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+TORNTPHARM,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61
+TRENT,con,CON_DEFAULT,Limited financial history available — further analysis recommended before investment decision,61

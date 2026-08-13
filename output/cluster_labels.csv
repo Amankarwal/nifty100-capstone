@@ -1,0 +1,98 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,3,Defensive Dividend Payers,1.1066
+ADANIENSOL,3,Defensive Dividend Payers,1.1149
+ADANIENT,3,Defensive Dividend Payers,1.403
+ADANIGREEN,4,Distressed or Turnaround,2.7994
+ADANIPORTS,4,Distressed or Turnaround,0.957
+ADANIPOWER,0,High-Quality Compounders,0.9976
+AMBUJACEM,3,Defensive Dividend Payers,0.9101
+APOLLOHOSP,3,Defensive Dividend Payers,0.4929
+ASIANPAINT,3,Defensive Dividend Payers,0.8787
+BAJAJ-AUTO,3,Defensive Dividend Payers,0.7024
+AXISBANK,2,Distressed or Turnaround,1.0119
+BAJAJFINSV,2,Distressed or Turnaround,2.2935
+BAJAJHLDNG,4,Distressed or Turnaround,2.1387
+BAJFINANCE,2,Distressed or Turnaround,2.4618
+BANKBARODA,2,Distressed or Turnaround,2.0447
+BHARTIARTL,4,Distressed or Turnaround,1.5752
+BEL,3,Defensive Dividend Payers,0.2888
+BHEL,3,Defensive Dividend Payers,1.4681
+BOSCHLTD,3,Defensive Dividend Payers,0.5317
+BPCL,0,High-Quality Compounders,1.5438
+BRITANNIA,0,High-Quality Compounders,0.6926
+CANBK,2,Distressed or Turnaround,3.1717
+CHOLAFIN,2,Distressed or Turnaround,0.8796
+CIPLA,4,Distressed or Turnaround,1.3189
+COALINDIA,0,High-Quality Compounders,1.7618
+DABUR,3,Defensive Dividend Payers,0.502
+DIVISLAB,3,Defensive Dividend Payers,0.4319
+DLF,3,Defensive Dividend Payers,1.261
+DMART,3,Defensive Dividend Payers,1.1703
+DRREDDY,3,Defensive Dividend Payers,0.4956
+EICHERMOT,3,Defensive Dividend Payers,0.625
+GAIL,3,Defensive Dividend Payers,0.5838
+GODREJCP,3,Defensive Dividend Payers,1.3085
+GRASIM,3,Defensive Dividend Payers,1.841
+HAL,3,Defensive Dividend Payers,0.5675
+HAVELLS,3,Defensive Dividend Payers,0.9996
+HCLTECH,3,Defensive Dividend Payers,0.7025
+HDFCBANK,4,Distressed or Turnaround,2.2037
+HDFCLIFE,4,Distressed or Turnaround,1.8117
+HEROMOTOCO,4,Distressed or Turnaround,1.6998
+HINDALCO,4,Distressed or Turnaround,0.8389
+HINDUNILVR,4,Distressed or Turnaround,1.3294
+ICICIBANK,4,Distressed or Turnaround,1.6346
+ICICIGI,4,Distressed or Turnaround,0.8758
+ICICIPRULI,4,Distressed or Turnaround,2.0476
+INDUSINDBK,2,Distressed or Turnaround,1.1496
+INFY,3,Defensive Dividend Payers,1.1417
+IOC,3,Defensive Dividend Payers,1.6994
+IRCTC,3,Defensive Dividend Payers,1.3733
+IRFC,4,Distressed or Turnaround,2.2297
+ITC,3,Defensive Dividend Payers,1.1861
+JINDALSTEL,3,Defensive Dividend Payers,0.7351
+JIOFIN,4,Distressed or Turnaround,1.114
+JSWENERGY,3,Defensive Dividend Payers,1.2515
+JSWSTEEL,3,Defensive Dividend Payers,1.1509
+KOTAKBANK,4,Distressed or Turnaround,0.7968
+LICI,0,High-Quality Compounders,1.2379
+LODHA,3,Defensive Dividend Payers,1.2826
+LT,0,High-Quality Compounders,1.322
+LTIM,1,Emerging Growth,0.5454
+M&M,3,Defensive Dividend Payers,0.9401
+MARUTI,3,Defensive Dividend Payers,0.5819
+MOTHERSON,3,Defensive Dividend Payers,0.5916
+NAUKRI,3,Defensive Dividend Payers,1.0961
+NESTLEIND,0,High-Quality Compounders,3.6812
+NHPC,3,Defensive Dividend Payers,1.8876
+NTPC,3,Defensive Dividend Payers,0.4803
+ONGC,3,Defensive Dividend Payers,1.6794
+PFC,2,Distressed or Turnaround,3.0489
+PIDILITIND,3,Defensive Dividend Payers,0.4455
+PNB,0,High-Quality Compounders,2.4211
+POWERGRID,4,Distressed or Turnaround,1.986
+RECLTD,2,Distressed or Turnaround,2.7094
+RELIANCE,3,Defensive Dividend Payers,1.8497
+SBILIFE,1,Emerging Growth,1.1145
+SHREECEM,3,Defensive Dividend Payers,0.5191
+SHRIRAMFIN,2,Distressed or Turnaround,1.5117
+SIEMENS,3,Defensive Dividend Payers,0.3944
+SUNPHARMA,3,Defensive Dividend Payers,0.4701
+TATACONSUM,3,Defensive Dividend Payers,0.5846
+TATAMOTORS,0,High-Quality Compounders,1.8765
+TATAPOWER,3,Defensive Dividend Payers,0.9449
+TATASTEEL,3,Defensive Dividend Payers,1.3459
+TCS,0,High-Quality Compounders,1.6386
+TECHM,3,Defensive Dividend Payers,0.7732
+TITAN,1,Emerging Growth,1.6661
+TORNTPHARM,3,Defensive Dividend Payers,0.7814
+TRENT,1,Emerging Growth,0.9863
+TVSMOTOR,3,Defensive Dividend Payers,1.6518
+ULTRACEMCO,3,Defensive Dividend Payers,0.3114
+UNIONBANK,2,Distressed or Turnaround,3.3105
+UNITDSPR,3,Defensive Dividend Payers,0.852
+VEDL,3,Defensive Dividend Payers,1.2282
+WIPRO,3,Defensive Dividend Payers,0.7589
+ZOMATO,1,Emerging Growth,2.548
+ZYDUSLIFE,3,Defensive Dividend Payers,0.4986
+INDIGO,4,Distressed or Turnaround,0.8789

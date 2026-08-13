@@ -1,0 +1,17 @@
+company_id,sector,cfo_quality_score,cfo_quality_label,capex_intensity_pct,capex_label,fcf_cagr_5yr,fcf_conversion_pct,distress_flag,deleveraging_flag,capital_allocation_label,id,company_name
+AXISBANK,Financials,1.5397,High Quality,7.4599,Moderate,,-32.66,True,False,Growth via Debt,AXISBANK,Axis Bank Ltd
+BAJAJFINSV,Financials,-2.7674,Accrual Risk,8.6803,Capital Intensive,,-175.1,True,False,Growth via Debt,BAJAJFINSV,Bajaj Finserv Ltd
+BAJFINANCE,Financials,-3.5386,Accrual Risk,11.5143,Capital Intensive,,-421.96,True,False,Growth via Debt,BAJFINANCE,Bajaj Finance Ltd
+BANKBARODA,Financials,-0.3801,Accrual Risk,1.0351,Asset Light,,-16.27,True,False,Growth via Debt,BANKBARODA,Bank of Baroda
+BHEL,Industrials,-3.256,Accrual Risk,5.1523,Moderate,,-226.86,True,False,Distress Signal,BHEL,"Bharat Heavy Electricals Limited
+"
+CHOLAFIN,Financials,-7.252,Accrual Risk,12.6878,Capital Intensive,,-597.3,True,False,Growth via Debt,CHOLAFIN,Cholamandalam Investment & Finance Company Ltd
+GRASIM,Industrials,0.1402,Accrual Risk,16.8573,Capital Intensive,,-123.0,True,False,Growth via Debt,GRASIM,Grasim Industries Ltd
+M&M,Consumer Discretionary,3.0097,High Quality,3.8487,Moderate,,-41.34,True,False,Growth via Debt,M&M,"Mahindra & Mahindra Ltd
+"
+PFC,Financials,-2.6816,Accrual Risk,3.4732,Moderate,,-283.05,True,False,Growth via Debt,PFC,Power Finance Corporation Ltd
+PNB,Financials,5.0712,High Quality,1.2969,Asset Light,,,True,False,Growth via Debt,PNB,Punjab National Bank
+RECLTD,Financials,-3.1754,Accrual Risk,3.556,Moderate,,-117.09,True,False,Growth via Debt,RECLTD,REC Ltd
+SHRIRAMFIN,Financials,-3.0208,Accrual Risk,0.6472,Asset Light,,-274.69,True,False,Growth via Debt,SHRIRAMFIN,"Shriram Finance Ltd
+"
+TVSMOTOR,Consumer Discretionary,-1.0827,Accrual Risk,2.3341,Asset Light,,-36.41,True,False,Growth via Debt,TVSMOTOR,TVS Motor Company Ltd
